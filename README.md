@@ -157,29 +157,4 @@ vsim -c -do run.do
 4. Add the debug core to the best-performing version and generate the bitstream
 5. Program the board with `bitstream/top.bit`
 
----
 
-## 📈 Results
-
-| Item | Result |
-|------|--------|
-| Best encoding | |
-| Achieved clock frequency | |
-| Setup / hold slack | |
-| Critical warnings / errors | None, bitstream generated successfully |
-
----
-
-## 👥 Team
-
-| Name |
-|------|
-| *Member 1* |
-| *Member 2* |
-| *Member 3* |
-
----
-
-## 📜 License
-
-Developed for educational purposes. Add a license before making the repository public.
